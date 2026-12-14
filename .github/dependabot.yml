@@ -16,6 +16,10 @@ updates:
       interval: weekly
     commit-message:
       prefix: build
+    ignore:
+      # see #24
+      - dependency-name: cssnano
+        update-types: ["version-update:semver-major"]
     groups:
       npm:
         patterns: ["*"]
